@@ -1,1 +1,1 @@
-# 2_banking-transaction-monitoring-automation
+# 2_banking-transaction-monitoring-automation-project
