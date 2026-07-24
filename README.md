@@ -16,6 +16,7 @@ Excel
 ## Automation Features
 
 vw_late_payment_alerts — Auto-flags transactions with late payments (3,359 flagged = 16.8%)
+
 vw_monthly_revenue_anomaly — Auto-detects months with >10% revenue drop
 
 ## Key Findings
