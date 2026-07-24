@@ -8,6 +8,7 @@ Automated transaction monitoring system for Aurora Bank simulating real-world ba
 
 MySQL — Queries, Views, Automated Monitoring
 Google Looker Studio — Interactive Dashboard
+Excel
 
 ## Dataset
 20,000 banking transactions across multiple product lines (Loans, Mortgages, Card Payments, Transfers) — 2023 to 2025
