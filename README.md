@@ -7,7 +7,9 @@ Automated transaction monitoring system for Aurora Bank simulating real-world ba
 ## Tools Used
 
 MySQL — Queries, Views, Automated Monitoring
+
 Google Looker Studio — Interactive Dashboard
+
 Excel
 
 ## Dataset
