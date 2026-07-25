@@ -2,13 +2,13 @@
 # Banking Transaction Monitoring & Revenue Analytics Automation
 
 ## Project Overview
-Automated transaction monitoring system for Aurora Bank simulating real-world banking operations — detecting payment anomalies, tracking revenue performance, and automating exception reporting.
+Automated transaction monitoring system for Aurora Bank simulating real-world banking operations - detecting payment anomalies, tracking revenue performance, and automating exception reporting.
 
 ## Tools Used
 
 MySQL — Queries, Views, Automated Monitoring
 
-Google Looker Studio — Interactive Dashboard
+Google Looker Studio - Interactive Dashboard
 
 Excel
 
@@ -17,9 +17,9 @@ Excel
 
 ## Automation Features
 
-vw_late_payment_alerts — Auto-flags transactions with late payments (3,359 flagged = 16.8%)
+vw_late_payment_alerts - Auto-flags transactions with late payments (3,359 flagged = 16.8%)
 
-vw_monthly_revenue_anomaly — Auto-detects months with >10% revenue drop
+vw_monthly_revenue_anomaly - Auto-detects months with >10% revenue drop
 
 ## Key Findings
 
